@@ -4,10 +4,10 @@ Read this file when a diagram needs a shape or a feature that SKILL.md does not 
 
 ## Special shapes
 
-**Person.** Use `shape: person` for a human actor, in a box diagram or a sequence diagram.
+**Person.** Use `class: person` of the house style for a human actor, in a box diagram or a sequence diagram. Copy `assets/person.svg` next to the `.d2` file. Do not use `shape: person`, because it draws a wide, heavy figure.
 
 ```d2
-customer: Customer {shape: person; class: outside}
+customer: Customer {class: person}
 ```
 
 **Database table.** Use `shape: sql_table` for a data model. Each child is a column. Its value is the type. Connect columns, not tables, so that the edge shows the key.

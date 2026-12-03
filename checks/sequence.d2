@@ -7,6 +7,7 @@ classes: {
   outside: {style: {fill: "#ECEAE4"; stroke: "#6B675F"; font-color: "#1F2328"}}
   core: {style: {fill: "#DDF0E4"; stroke: "#2E7350"; font-color: "#1F2328"}}
   group: {style: {fill: "#FAFAF8"; stroke: "#8C959F"; font-color: "#1F2328"}}
+  person: {shape: image; icon: ../assets/person.svg; width: 70; height: 98; style.stroke: "#6B675F"}
 }
 
 # The title is the label of the sequence diagram, because a title with near
@@ -16,7 +17,7 @@ payment: "Card payment with a decline path" {
   label.near: outside-top-left
   style: {font-size: 40; bold: true; font-color: "#1F2328"; stroke: transparent; fill: transparent}
 
-  customer: Customer {shape: person; class: outside}
+  customer: Customer {class: person}
   shop: Shop {class: core}
   provider: Payment provider {class: outside}
 

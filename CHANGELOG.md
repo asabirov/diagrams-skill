@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- **Person figure.** A person is now a slim, friendly avatar: `class: person` of the house style draws `assets/person.svg`. `shape: person` drew a wide, heavy figure next to the boxes.
+
 ## 0.8.1 — 2026-11-18
 
 ### Fixed
