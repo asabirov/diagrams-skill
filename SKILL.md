@@ -22,7 +22,7 @@ Decide these four things before you write the source:
 | --- | --- | --- |
 | What connects, and where are the boundaries? | Boxes in named groups | "Box diagrams" below |
 | Which conditions lead to which outcomes? | Flow, or a decision table if clearer | "Box diagrams" below |
-| What does the customer do, including interruptions? | Flow that starts at a `shape: person` | "Box diagrams" below |
+| What does the customer do, including interruptions? | Flow that starts at a `class: person` | "Box diagrams" below |
 | Which states and transitions are possible? | State diagram | "State diagrams" below |
 | Who sends what, in what order? | Sequence diagram | "Sequence diagrams" below |
 | Which tables hold the data, and how do they join? | `shape: sql_table` | [references/features.md](references/features.md) |
@@ -61,7 +61,7 @@ title: "Orders: how a request is stored" {
 }
 
 classes: {
-  # outside: people, browsers and other companies' systems
+  # outside: browsers and other companies' systems
   outside: {style: {fill: "#ECEAE4"; stroke: "#6B675F"; font-color: "#1F2328"}}
   # way in: what first receives a request, such as a web app, API or queue
   way-in: {style: {fill: "#DCEAF7"; stroke: "#2F6596"; font-color: "#1F2328"}}
@@ -69,12 +69,14 @@ classes: {
   core: {style: {fill: "#DDF0E4"; stroke: "#2E7350"; font-color: "#1F2328"}}
   # records: databases, files and other stored data
   records: {style: {fill: "#F8EBCB"; stroke: "#8F6A12"; font-color: "#1F2328"}}
+  # person: a human actor, drawn as a slim, friendly avatar
+  person: {shape: image; icon: ./person.svg; width: 70; height: 98; style.stroke: "#6B675F"}
   # group: a boundary around boxes, such as a system or a team
   group: {style: {fill: "#FAFAF8"; stroke: "#8C959F"; font-color: "#1F2328"}}
 }
 ```
 
-The two stroke lines give one-way and two-way edges the same grey. Without them, D2 draws edges blue. The font-size lines make the text large enough to stay readable at 2000 px wide. Set `class` on each box, including the boxes inside a group. Draw records as `shape: cylinder` and people as `shape: person`.
+The two stroke lines give one-way and two-way edges the same grey. Without them, D2 draws edges blue. The font-size lines make the text large enough to stay readable at 2000 px wide. Set `class` on each box, including the boxes inside a group. Draw records as `shape: cylinder`. Draw a person with `class: person`, and copy `assets/person.svg` of this skill next to the `.d2` file. Do not use `shape: person`, because it draws a wide, heavy figure.
 
 Draw no legend unless the reader asks for one. Then add only the kinds that the diagram uses:
 

@@ -21,9 +21,11 @@ classes: {
   core: {style: {fill: "#DDF0E4"; stroke: "#2E7350"; font-color: "#1F2328"}}
   # records: databases, files and other stored data
   records: {style: {fill: "#F8EBCB"; stroke: "#8F6A12"; font-color: "#1F2328"}}
+  # person: a human actor, drawn as a slim, friendly avatar
+  person: {shape: image; icon: ../assets/person.svg; width: 70; height: 98; style.stroke: "#6B675F"}
 }
 
-customer: Customer {shape: person; class: outside}
+customer: Customer {class: person}
 basket: Opens\nthe basket {class: way-in}
 address: Enters\nthe address {class: way-in}
 pay: Pays\nby card {class: core}
